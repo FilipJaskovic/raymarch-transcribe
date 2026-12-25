@@ -1,4 +1,6 @@
-# raymarch-transcribe
+<img src="Logo.svg" width="88" alt="">
+
+# Raymarch: Transcribe
 
 Speech to text plugin for [Raymarch](https://github.com/SylvanFranklin/raymarch) with Phonon-2 and NVIDIA Parakeet TDT 0.6B v3, on device
 through [FluidAudio](https://github.com/FluidInference/FluidAudio) Core ML models (Apple Neural Engine).
